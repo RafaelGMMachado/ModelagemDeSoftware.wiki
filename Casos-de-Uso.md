@@ -10,7 +10,7 @@
 1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado.<br>
 2. Sistema retornar informações solicitadas.
 ~~~
-
+---
 
 | **Identificação**     | **UC_02**                                         |
 | ---	                | ---	                                            |
@@ -30,7 +30,7 @@
 1. Informações de login inválidas
 2. Sistema nega o login
 ~~~
-
+---
 
 | **Identificação**     | **UC_03**                                          |
 | ---	                | ---	                                             |
@@ -51,7 +51,7 @@
 1. Sistema verifica que não é possível renovar o livro <br>
 2. Sistema solicita devolução.
 ~~~
-
+---
 | **Identificação**     | **UC_04** |
 | ---	                | ---	                                              |
 | Função                | Pagar Multa                                         |	
@@ -67,7 +67,7 @@
 4. Adquirente informa ao sistema que o pagamento foi realizado. <br>
 5. Sistema remove a multa a pagar.
 ~~~
-
+---
 | **Identificação**     | **UC_05** |
 | ---	                | ---	                                                        |
 | Função                | Devolução                                                     |	
@@ -83,7 +83,7 @@
 4. Funcionário registra o livro como devolvido. <br>
 5. Sistema processa o registo.
 ~~~
-
+---
 | **Identificação**     | **UC_06** |
 | ---	                | ---	                                            |
 | Função                | Empréstimo                                        |	
@@ -99,7 +99,7 @@
 4. Funcionário registra o livro como emprestado. <br>
 5. Sistema processa o registo.
 ~~~
-
+---
 | **Identificação**     | **UC_07** |
 | ---	                | ---	                                                                         |
 | Função                | Atualizar Inventário                                                           |	
@@ -113,7 +113,7 @@
 2. Atualiza informação de inventário no sistema. <br>
 3. Sistema aplica atualizações.
 ~~~
-
+---
 | **Identificação**     | **UC_08** |
 | ---	                | ---	                                            |
 | Função                | Cadastro                                          |	
@@ -125,7 +125,7 @@
 ~~~
 1. Funcionário deseja cadastrar um usuário ou um livro.
 ~~~
-
+---
 | **Identificação**     | **UC_09** |
 | ---	                | ---	                                            |
 | Função                | Cadastro de Usuário                               |	
@@ -141,7 +141,7 @@
 4. Aluno define senha. <br>
 5. Sistema cadastra o aluno.
 ~~~
-
+---
 | **Identificação**     | **UC_10** |
 | ---	                | ---	                                            |
 | Função                | Cadastro de Livro                                 |	
