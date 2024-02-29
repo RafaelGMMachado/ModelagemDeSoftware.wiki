@@ -7,6 +7,6 @@
 
 <details>
 <summary>Fluxo Principal</summary>
-1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado
+1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado<br>
 2. Sistema retornar informações solicitadas 
 </details>
