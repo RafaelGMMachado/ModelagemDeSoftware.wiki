@@ -7,7 +7,7 @@
 
 ### Fluxo Principal:
 ~~~
-1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado.<br>
+1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado.
 2. Sistema retornar informações solicitadas.
 ~~~
 ---
@@ -21,8 +21,8 @@
 
 ### Fluxo Principal:
 ~~~
-1. Ator informa RA e senha <br>
-2. Sistema verifica as informações inseridas [FS001] <br>
+1. Ator informa RA e senha 
+2. Sistema verifica as informações inseridas [FS001] 
 3. Sistema autoriza login.
 ~~~
 ### Fluxo Secundário:
@@ -41,14 +41,14 @@
 
 ### Fluxo Principal:
 ~~~
-1. Aluno realiza autenticação [UC_02] <br>
-2. Aluno informa o livro que deseja renovar <br>
-3. Sistema verifica se é possível realizar a renovação [FS001] <br>
+1. Aluno realiza autenticação [UC_02] 
+2. Aluno informa o livro que deseja renovar 
+3. Sistema verifica se é possível realizar a renovação [FS001]
 4. Período de empréstimo renovado.
 ~~~
 ### Fluxo Secundário:
 ~~~
-1. Sistema verifica que não é possível renovar o livro <br>
+1. Sistema verifica que não é possível renovar o livro
 2. Sistema solicita devolução.
 ~~~
 ---
@@ -61,10 +61,10 @@
 
 ### Fluxo Principal:
 ~~~
-1. Aluno realiza autenticação [UC_02] <br>
-2. Aluno paga a multa. <br>
-3. Adquirente recebe o pagamento. <br>
-4. Adquirente informa ao sistema que o pagamento foi realizado. <br>
+1. Aluno realiza autenticação [UC_02]
+2. Aluno paga a multa.
+3. Adquirente recebe o pagamento.
+4. Adquirente informa ao sistema que o pagamento foi realizado.
 5. Sistema remove a multa a pagar.
 ~~~
 ---
@@ -77,10 +77,10 @@
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário recebe o livro do Aluno. <br>
-2. Funcionário solicita autenticação do aluno. <br>
-3. Aluno realiza autenticação [UC_02] [FS001]. <br>
-4. Funcionário registra o livro como devolvido. <br>
+1. Funcionário recebe o livro do Aluno.
+2. Funcionário solicita autenticação do aluno.
+3. Aluno realiza autenticação [UC_02] [FS001].
+4. Funcionário registra o livro como devolvido.
 5. Sistema processa o registo.
 ~~~
 ---
@@ -93,10 +93,10 @@
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário recebe o livro do Aluno. <br>
-2. Funcionário solicita autenticação do aluno <br>
-3. Aluno realiza autenticação [UC_02] [FS001]. <br>
-4. Funcionário registra o livro como emprestado. <br>
+1. Funcionário recebe o livro do Aluno.
+2. Funcionário solicita autenticação do aluno
+3. Aluno realiza autenticação [UC_02] [FS001].
+4. Funcionário registra o livro como emprestado.
 5. Sistema processa o registo.
 ~~~
 ---
@@ -109,8 +109,8 @@
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário seleciona livro desejado. <br>
-2. Atualiza informação de inventário no sistema. <br>
+1. Funcionário seleciona livro desejado.
+2. Atualiza informação de inventário no sistema.
 3. Sistema aplica atualizações.
 ~~~
 ---
@@ -135,10 +135,10 @@
 
 ### Fluxo Principal:
 ~~~
-1. Aluno solicita cadastro. <br>
-2. Funcionário realiza cadastro por meio do RA. <br>
-3. Funcionário solicita definição de senha para aluno. <br>
-4. Aluno define senha. <br>
+1. Aluno solicita cadastro.
+2. Funcionário realiza cadastro por meio do RA.
+3. Funcionário solicita definição de senha para aluno.
+4. Aluno define senha.
 5. Sistema cadastra o aluno.
 ~~~
 ---
@@ -151,8 +151,8 @@
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário insere ISBN do livro. <br>
-2. Sistema solicita informações sobre o livro para a API Livros. <br>
-3. API Livros retorna informações para o sistema. <br>
+1. Funcionário insere ISBN do livro.
+2. Sistema solicita informações sobre o livro para a API Livros.
+3. API Livros retorna informações para o sistema.
 4. Livro consta no inventário da biblioteca.
 ~~~
