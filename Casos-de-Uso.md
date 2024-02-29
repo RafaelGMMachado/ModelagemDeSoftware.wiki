@@ -117,47 +117,42 @@
 | **Identificação**     | **UC_08** |
 | ---	                | ---	                                            |
 | Função                | Cadastro                                          |	
-| Atores                | Aluno, Funcionário                                |
+| Atores                | Funcionário, API Livros                           |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]             |
-| Pós-Condições  	| Livro emprestado para o Aluno                     |
+| Pós-Condições  	| Item cadastrado                                   |
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário recebe o livro do Aluno. <br>
-2. Funcionário solicita autenticação do aluno <br>
-3. Aluno realiza autenticação [UC_02] [FS001]. <br>
-4. Funcionário registra o livro como emprestado. <br>
-5. Sistema processa o registo.
+1. Funcionário deseja cadastrar um usuário ou um livro.
 ~~~
 
 | **Identificação**     | **UC_09** |
 | ---	                | ---	                                            |
-| Função                | Empréstimo                                        |	
+| Função                | Cadastro de Usuário                               |	
 | Atores                | Aluno, Funcionário                                |
-| Pré-Condição  	| Funcionário estar autenticado [UC_02]             |
-| Pós-Condições  	| Livro emprestado para o Aluno                     |
+| Pré-Condição  	| Um aluno que precisa ser cadastrado               |
+| Pós-Condições  	| Aluno cadastrado                                  |
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário recebe o livro do Aluno. <br>
-2. Funcionário solicita autenticação do aluno <br>
-3. Aluno realiza autenticação [UC_02] [FS001]. <br>
-4. Funcionário registra o livro como emprestado. <br>
-5. Sistema processa o registo.
+1. Aluno solicita cadastro. <br>
+2. Funcionário realiza cadastro por meio do RA. <br>
+3. Funcionário solicita definição de senha para aluno. <br>
+4. Aluno define senha. <br>
+5. Sistema cadastra o aluno.
 ~~~
 
 | **Identificação**     | **UC_10** |
 | ---	                | ---	                                            |
-| Função                | Empréstimo                                        |	
-| Atores                | Aluno, Funcionário                                |
-| Pré-Condição  	| Funcionário estar autenticado [UC_02]             |
-| Pós-Condições  	| Livro emprestado para o Aluno                     |
+| Função                | Cadastro de Livro                                 |	
+| Atores                | Funcionário, API Livros                           |
+| Pré-Condição  	| Um livro que precisa ser cadastrado               |
+| Pós-Condições  	| Livro cadastrado                                  |
 
 ### Fluxo Principal:
 ~~~
-1. Funcionário recebe o livro do Aluno. <br>
-2. Funcionário solicita autenticação do aluno <br>
-3. Aluno realiza autenticação [UC_02] [FS001]. <br>
-4. Funcionário registra o livro como emprestado. <br>
-5. Sistema processa o registo.
+1. Funcionário insere ISBN do livro. <br>
+2. Sistema solicita informações sobre o livro para a API Livros. <br>
+3. API Livros retorna informações para o sistema. <br>
+4. Livro consta no inventário da biblioteca.
 ~~~
