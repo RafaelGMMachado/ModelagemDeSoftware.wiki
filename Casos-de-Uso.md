@@ -1,3 +1,6 @@
+
+- [Diagrama](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/CasosDeUso/UseCaseDiagramProjeto1.jpg)
+
 | **Identificação**     | **UC_01** |
 | ---	                | ---	                                            |
 | Função                | Consultar Livro                                   |	
