@@ -1,7 +1,7 @@
 
 ![Diagrama](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/CasosDeUso/UseCaseDiagramProjeto1.jpg)
 
-| **Identificação**     | **UC_01** |
+| **Identificação**     | **UC_01 - Consultar** |
 | ---	                | ---	                                            |
 | Função                | Consultar Livro                                   |	
 | Atores                | Aluno, Funcionário                                |
@@ -15,7 +15,7 @@
 ~~~
 ---
 
-| **Identificação**     | **UC_02**                                         |
+| **Identificação**     | **UC_02 - Autenticação**                                         |
 | ---	                | ---	                                            |
 | Função                | Autenticação                                      |	
 | Atores                | Aluno, Funcionário                                |
