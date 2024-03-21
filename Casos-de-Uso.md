@@ -3,7 +3,7 @@
 
 | **Identificação**     | **UC_01 - Consultar** |
 | ---	                | ---	                                            |
-| Função                | Consultar Livro                                   |	
+| Função                | Consultar se Livro está cadastrado                |	
 | Atores                | Aluno, Funcionário                                |
 | Pré-Condição  	| ?     |
 | Pós-Condições  	| Aluno ou Funcionário ter as informações dos livros|
@@ -15,9 +15,9 @@
 ~~~
 ---
 
-| **Identificação**     | **UC_02 - Autenticação**                                         |
+| **Identificação**     | **UC_02 - Autenticação**                          |
 | ---	                | ---	                                            |
-| Função                | Autenticação                                      |	
+| Função                | Autentica funcionário ou aluno                    |	
 | Atores                | Aluno, Funcionário                                |
 | Pré-Condição  	| Ator estar previamente cadastrado no sistema      |
 | Pós-Condições  	| Ator estar autenticado para uso do sistema        |
@@ -71,9 +71,9 @@
 5. Sistema remove a multa a pagar.
 ~~~
 ---
-| **Identificação**     | **UC_05 - Devolução** |
+| **Identificação**     | **UC_05 - Devolução**                                         |
 | ---	                | ---	                                                        |
-| Função                | Devolução da Cópia do Empréstimo                              |	
+| Função                | Registra devolução da Cópia do Empréstimo                     |	
 | Atores                | Aluno, Funcionário                                            |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]. Ter um livro emprestado|
 | Pós-Condições  	| Livro volta ao inventário                                     |
@@ -87,7 +87,7 @@
 5. Sistema processa o registo.
 ~~~
 ---
-| **Identificação**     | **UC_06 - Empréstimo** |
+| **Identificação**     | **UC_06 - Empréstimo**                            |
 | ---	                | ---	                                            |
 | Função                | Realiza o empréstimo da Cópia                     |	
 | Atores                | Aluno, Funcionário                                |
@@ -103,9 +103,9 @@
 5. Sistema processa o registo.
 ~~~
 ---
-| **Identificação**     | **UC_07** |
+| **Identificação**     | **UC_07** - Atualizar|
 | ---	                | ---	                                                                         |
-| Função                | Atualizar Inventário                                                           |	
+| Função                | Atualiza Inventário                                                           |	
 | Atores                | Funcionário                                                                    |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]. Livro cadastrado no sistema             |
 | Pós-Condições  	| Livro emprestado para o Aluno                                                  |
@@ -117,9 +117,9 @@
 3. Sistema aplica atualizações.
 ~~~
 ---
-| **Identificação**     | **UC_08** |
+| **Identificação**     | **UC_08** - Cadastro|
 | ---	                | ---	                                            |
-| Função                | Cadastro                                          |	
+| Função                | Cadastra tanto usuários quanto livros             |	
 | Atores                | Funcionário, API Livros                           |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]             |
 | Pós-Condições  	| Item cadastrado                                   |
@@ -129,7 +129,7 @@
 1. Funcionário deseja cadastrar um usuário ou um livro.
 ~~~
 ---
-| **Identificação**     | **UC_09** |
+| **Identificação**     | **UC_09** - Cadastro -> Usuário|
 | ---	                | ---	                                            |
 | Função                | Cadastro de Usuário                               |	
 | Atores                | Aluno, Funcionário                                |
@@ -145,7 +145,7 @@
 5. Sistema cadastra o aluno.
 ~~~
 ---
-| **Identificação**     | **UC_10** |
+| **Identificação**     | **UC_10** - Cadastro -> Livros|
 | ---	                | ---	                                            |
 | Função                | Cadastro de Livro                                 |	
 | Atores                | Funcionário, API Livros                           |
