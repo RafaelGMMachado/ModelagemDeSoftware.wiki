@@ -35,9 +35,9 @@
 ~~~
 ---
 
-| **Identificação**     | **UC_03**                                          |
+| **Identificação**     | **UC_03 - Renovação**                              |
 | ---	                | ---	                                             |
-| Função                | Renovação                                          |	
+| Função                | Renovar Empréstimo                                 |	
 | Atores                | Aluno                                              |
 | Pré-Condição  	| Estar autenticado [UC_02]. Ter um livro emprestado.|
 | Pós-Condições  	| Aluno ter o período de empréstimo renovado         |
@@ -55,9 +55,9 @@
 2. Sistema solicita devolução.
 ~~~
 ---
-| **Identificação**     | **UC_04** |
+| **Identificação**     | **UC_04 - Pagar Multa** |
 | ---	                | ---	                                              |
-| Função                | Pagar Multa                                         |	
+| Função                | Aluno realiza pagamento da multo do empréstimo      |	
 | Atores                | Aluno, Adquirente                                   |
 | Pré-Condição  	| Estar autenticado [UC_02]. Ter uma multa para pagar.|
 | Pós-Condições  	| Multa removida do nome do aluno                     |
@@ -71,9 +71,9 @@
 5. Sistema remove a multa a pagar.
 ~~~
 ---
-| **Identificação**     | **UC_05** |
+| **Identificação**     | **UC_05 - Devolução** |
 | ---	                | ---	                                                        |
-| Função                | Devolução                                                     |	
+| Função                | Devolução da Cópia do Empréstimo                              |	
 | Atores                | Aluno, Funcionário                                            |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]. Ter um livro emprestado|
 | Pós-Condições  	| Livro volta ao inventário                                     |
@@ -87,9 +87,9 @@
 5. Sistema processa o registo.
 ~~~
 ---
-| **Identificação**     | **UC_06** |
+| **Identificação**     | **UC_06 - Empréstimo** |
 | ---	                | ---	                                            |
-| Função                | Empréstimo                                        |	
+| Função                | Realiza o empréstimo da Cópia                     |	
 | Atores                | Aluno, Funcionário                                |
 | Pré-Condição  	| Funcionário estar autenticado [UC_02]             |
 | Pós-Condições  	| Livro emprestado para o Aluno                     |
