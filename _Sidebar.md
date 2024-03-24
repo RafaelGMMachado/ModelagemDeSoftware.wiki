@@ -3,3 +3,5 @@
 ### Diagramas
 - [Casos de Uso](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Casos-de-Uso)
 - [Classes](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Classes)
+- [Sequencia](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Sequencia)
+
