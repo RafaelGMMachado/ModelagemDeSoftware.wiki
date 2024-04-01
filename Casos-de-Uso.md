@@ -129,7 +129,7 @@
 1. Funcionário deseja cadastrar um usuário ou um livro.
 ~~~
 ---
-| **Identificação**     | **UC_09** - Cadastro -> Usuário|
+| **Identificação**     | **UC_09** - Usuário|
 | ---	                | ---	                                            |
 | Função                | Cadastro de Usuário                               |	
 | Atores                | Aluno, Funcionário                                |
@@ -145,7 +145,7 @@
 5. Sistema cadastra o aluno.
 ~~~
 ---
-| **Identificação**     | **UC_10** - Cadastro -> Livros|
+| **Identificação**     | **UC_10** - Livros|
 | ---	                | ---	                                            |
 | Função                | Cadastro de Livro                                 |	
 | Atores                | Funcionário, API Livros                           |
