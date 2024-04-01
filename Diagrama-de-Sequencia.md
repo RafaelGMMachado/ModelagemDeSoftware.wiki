@@ -4,20 +4,20 @@
 ## Diagrama de Devolução
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Devolução.png)
 
-## Diagrama de Autenticação
+## Diagrama de Empréstimo
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Emprestimo.png)
 
-## Diagrama de Autenticação
+## Diagrama de Renovacao
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Renovacao.png)
 
-## Diagrama de Autenticação
+## Diagrama de Atualizar
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/atualizar.drawio.png)
 
-## Diagrama de Autenticação
+## Diagrama de Cadastro de Usuario
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/cadastroDeUsuario.png)
 
-## Diagrama de Autenticação
+## Diagrama de Consulta de Livro
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/consultarLivro.png)
 
-## Diagrama de Autenticação
+## Diagrama de Pagamento de Multa
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/pagarMulta.png)
