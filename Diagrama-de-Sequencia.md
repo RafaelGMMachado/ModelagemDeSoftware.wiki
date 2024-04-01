@@ -8,10 +8,10 @@
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Emprestimo.png)
 
 ## Diagrama de Renovacao
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Renovacao.png)
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Renovacao.drawio.png)
 
 ## Diagrama de Atualizar
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/atualizar.drawio.png)
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/atualizar.png)
 
 ## Diagrama de Cadastro de Usuario
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/cadastroDeUsuario.png)
