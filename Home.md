@@ -2,8 +2,8 @@ Welcome to the ModelagemDeSoftware wiki!
 
 Rafael Machado | 22.221.052-8
 
-Fernando Shiraishi | R.A 
+Fernando Shiraishi | 22.221.014-8
 
-Andrias Matheus | R.A 
+Andrias Matheus | 22.221.030-4
 
-Bruna Borelli | R.A 
+Bruna Borelli | 22.121.119-6 
