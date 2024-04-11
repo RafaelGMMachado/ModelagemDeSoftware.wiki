@@ -1,5 +1,5 @@
 ## Diagrama de Autenticação
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Autenticacao.drawio.png)
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/3.Sequence/DS%20-%20Autenticacao.png)
 
 ## Diagrama de Devolução
 ![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/Sequence/Devolução.png)
