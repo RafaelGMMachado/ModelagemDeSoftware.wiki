@@ -1,5 +1,5 @@
 
-![Diagrama](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/CasosDeUso/UseCaseDiagramProjeto1.png)
+![Diagrama](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/1.CasosDeUso/DCU%20-%20UseCaseDiagramProjeto.png)
 
 | **Identificação**     | **UC_01 - Consultar** |
 | ---	                | ---	                                            |
