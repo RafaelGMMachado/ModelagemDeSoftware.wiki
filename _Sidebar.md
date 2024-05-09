@@ -7,3 +7,14 @@
 - [Estados](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Estados)
 - [Atividades](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagramas-de-Atividade)
 
+
+## Projeto 2 - Crawler
+
+### Diagramas
+- [Casos de Uso]()
+- [Classes]()
+- [Sequencia]()
+- [Estados]()
+- [Atividades]()
+
+
