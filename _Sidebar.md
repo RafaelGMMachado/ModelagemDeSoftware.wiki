@@ -11,10 +11,10 @@
 ## Projeto 2 - Crawler
 
 ### Diagramas
-- [Casos de Uso]()
-- [Classes]()
-- [Sequencia]()
-- [Estados]()
-- [Atividades]()
+- [Casos de Uso](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Casos-de-Uso-Proj2)
+- [Classes](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Classes-Proj2)
+- [Sequencia](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Sequencia-Proj2)
+- [Estados](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Estados-Proj2)
+- [Atividades](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagramas-de-Atividade-Proj2)
 
 
