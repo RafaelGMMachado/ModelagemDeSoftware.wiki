@@ -1,14 +1,18 @@
 | **Identificação**     | **Busca** |
 | ---	                | ---	                                            |
 | Função                | Consultar se Livro está cadastrado                |	
-| Atores                | Aluno, Funcionário                                |
+| Atores                | Usuário                                |
 | Pré-Condição  	| ?     |
 | Pós-Condições  	| Aluno ou Funcionário ter as informações dos livros|
 
 ### Fluxo Principal:
 ~~~
-1. Aluno ou Funcionário informa o nome, autor ou código de livro desejado.
-2. Sistema retornar informações solicitadas.
+1. Ator acessa o sistema.
+2. Ator consulta as URLs cadastradas.
+3. Sistema busca o conteúdo das URLs cadastradas.
+4. Sistema extrai e alimenta a lista de URLs recursivamente.
+5. Sistema exibe as URLs disponíveis para o Ator.
+6. Ator acessa as URLs disponíveis.
 ~~~
 ---
 
