@@ -34,3 +34,10 @@
 3. Atualiza a lista de links.
 4. Salva o processo.
 ~~~
+---
+
+### Fluxo Alternativo:
+~~~
+2.1 Sistema recusa link devido a um erro ou link repetido.
+2.2 Sistema notifica erro.
+~~~
