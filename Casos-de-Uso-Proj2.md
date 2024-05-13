@@ -1,3 +1,7 @@
+
+![Diagrama](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto2/Diagramas/1.CasosDeUso/DCU%20-%20UseCaseDiagramProjeto2.png)
+
+
 | **Identificação**     | **Busca** |
 | ---	                | ---	                                            |
 | Função                | Consultar se Livro está cadastrado                |	
