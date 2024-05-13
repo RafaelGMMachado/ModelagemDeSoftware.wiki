@@ -25,12 +25,8 @@
 
 ### Fluxo Principal:
 ~~~
-1. Ator informa RA e senha 
-2. Sistema verifica as informações inseridas [FS001] 
-3. Sistema autoriza login.
-~~~
-### Fluxo Secundário:
-~~~
-1. Informações de login inválidas
-2. Sistema nega o login
+1. Usuário acessa a interface principal do software. 
+2. Seleciona opção de Atualização de links.
+3. Atualiza a lista de links.
+4. Salva o processo.
 ~~~
