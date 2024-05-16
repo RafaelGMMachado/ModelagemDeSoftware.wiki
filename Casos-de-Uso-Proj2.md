@@ -4,10 +4,10 @@
 
 | **Identificação**     | **Busca** |
 | ---	                | ---	                                            |
-| Função                | Consultar se Livro está cadastrado                |	
+| Função                | Busca as URLs cadastradas                |	
 | Atores                | Usuário                                |
 | Pré-Condição  	| ?     |
-| Pós-Condições  	| Aluno ou Funcionário ter as informações dos livros|
+| Pós-Condições  	| Usuário ter as informações das URLs |
 
 ### Fluxo Principal:
 ~~~
@@ -22,10 +22,10 @@
 
 | **Identificação**     | **Atualizar URLs**                          |
 | ---	                | ---	                                            |
-| Função                | Autentica funcionário ou aluno                    |	
-| Atores                | Aluno, Funcionário                                |
-| Pré-Condição  	| Ator estar previamente cadastrado no sistema      |
-| Pós-Condições  	| Ator estar autenticado para uso do sistema        |
+| Função                | Atualiza a lista de URLs                    |	
+| Atores                | Usuário                                |
+| Pré-Condição  	| ?     |
+| Pós-Condições  	| ?        |
 
 ### Fluxo Principal:
 ~~~
