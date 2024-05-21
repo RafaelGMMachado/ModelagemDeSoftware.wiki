@@ -1,8 +1,8 @@
-# Cópia
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/4.Estados/DE%20-%20C%C3%B3pia.png)
-# Empréstimo
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/4.Estados/DE%20-%20Empr%C3%A9stimo.png)
-# Multa
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/4.Estados/DE%20-%20Multa.png)
-# Usuário
-![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto1/Diagramas/4.Estados/DE%20-%20Usu%C3%A1rio.png)
+# Crawler
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto2/Diagramas/4.Estados/PJ2_DE_Crawler.png)
+# Fetcher
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto2/Diagramas/4.Estados/PJ2_DE_Fetcher.png)
+# DNS
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto2/Diagramas/4.Estados/PJ2_DE_DNS.png)
+# Cache
+![](https://github.com/RafaelGMMachado/ModelagemDeSoftware/blob/main/Projeto2/Diagramas/4.Estados/PJ2_DE_Cache.png)
